@@ -14,3 +14,4 @@
 * https://github.com/ionic-team/ionic-app-scripts
 * https://github.com/gshigeto/ionic-environment-variables
 * https://webpack.js.org/plugins/define-plugin/
+* https://stackoverflow.com/questions/41473262/deploying-ionic2-on-heroku
