@@ -1,6 +1,6 @@
 # The problam we targeting :
-
-
+Having a web app develop in Ionic framework and [Deploying to heroku with Git](https://devcenter.heroku.com/articles/git).
+I must manage at least two environments, prod(uction) and dev(elopment), and another importent requaierment is, 
 
 # The solution :
 
