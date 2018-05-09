@@ -3,7 +3,7 @@ Having a web app developed in Ionic framework and [Deploying to heroku with Git]
 I must manage at least two environments, prod(uction) and dev(elopment), and another important requirement is that no sensitive data (e.g API_URL, CLIENT_KEY) will publicly sit in the app's git repo.<br>
 
 so .. <br>
-first, manage two envaierments, prod and dev, with different behaviors - in this case **inject different envaierment variables values in mode dev amd mode prod**. <br>
+first, manage two envaierments, prod and dev, with different behaviors - in this case **inject different envaierment variables values in dev mode and prod mode**. <br>
 seconde, inject envaierment variable - conataininig **sensitive values** - on the heroku server **without it sitting in the repo**. <br>
 
 
