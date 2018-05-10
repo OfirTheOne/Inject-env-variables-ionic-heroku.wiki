@@ -10,6 +10,14 @@ we dealing with multiples framework in this process Angular, Ionic, Webpack and 
 
 # The solution :
 
+**Low level configuration** : 
+in you package.json make sure that "@ionic/app-scripts", "typescript" in the "dependencies" enrty <br>
+
+    dependencies : {
+    ... 
+        "@ionic/app-scripts": "3.1.9", 
+        "typescript": "~2.6.2" 
+    } 
 
 ## What you need to do 
 
