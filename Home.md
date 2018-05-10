@@ -27,3 +27,8 @@ we dealing with multiples framework in this process Angular, Ionic, Webpack and 
 * https://forum.ionicframework.com/t/howto-webpack/47694
 * https://www.williamghelfi.com/blog/2017/06/22/ionic-environments-webpack/
 * https://blog.grossman.io/writing-es6-ionic-code-with-webpack/
+* http://blog.lssinc.com/2017/04/24/ionic-environment-variables-the-best-way/
+** http://geeklearning.io/our-project-template-to-build-awesome-ionic-apps-using-webpack-and-typescript/
+* https://angular.io/guide/dependency-injection-pattern
+** https://codecraft.tv/courses/angular/dependency-injection-and-providers/tokens/
+* https://github.com/roblouie/ionic2-environment-variables/blob/master/webpack.config.js
