@@ -11,14 +11,16 @@ we dealing with multiples framework in this process Angular, Ionic, Webpack and 
 # The solution :
 
 **Handle the low level configuretion** : <br>
+1. <br>
 in your package.json make sure that "@ionic/app-scripts", "typescript" in the "dependencies" enrty <br>
 
-    dependencies : {
+    "dependencies" : {
         ... 
         "@ionic/app-scripts": "3.1.9", 
         "typescript": "~2.6.2" 
     } 
 
+2. <br>
 to the "scripts" entry add the following : <br>
 
     scripts : {
@@ -30,7 +32,15 @@ to the "scripts" entry add the following : <br>
 with `--prod` we set the prod flag up during the build on the server, and `webpack` configure the way that webpack will bundle our app. <br>
 more on this setup [here](https://github.com/ionic-team/ionic-app-scripts#command-line-flags).<br>
 
+3. <br>
+add an entry called `config` to your package.json as in the following : <br>
+`
+    "config" : {
+        "ionic_webpack": "./config/webpack.config.js"
+    }
+`
 
+<br>
 **Handle the webpack configuretion** : <br>
 on the root of your app (same level as node_modules) create a folder name `config`, and in it create a file name `webpack.config.js` .
 
