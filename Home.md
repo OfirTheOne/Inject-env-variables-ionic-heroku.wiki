@@ -6,6 +6,7 @@ so .. <br>
 * first, manage two envaierments, prod and dev, with different behaviors - in this case **inject different envaierment variables values in dev mode and prod mode**. <br>
 * seconde, inject envaierment variable - conataininig **sensitive values** - on the heroku server **without it sitting in the repo**. <br>
 
+we dealing with multiples framework in this process Angular, Ionic, Webpack and Heroku 
 
 # The solution :
 
@@ -25,3 +26,4 @@ so .. <br>
 * https://stackoverflow.com/questions/43598311/component-is-part-of-the-declaration-of-2-modules/47394702
 * https://forum.ionicframework.com/t/howto-webpack/47694
 * https://www.williamghelfi.com/blog/2017/06/22/ionic-environments-webpack/
+* https://blog.grossman.io/writing-es6-ionic-code-with-webpack/
