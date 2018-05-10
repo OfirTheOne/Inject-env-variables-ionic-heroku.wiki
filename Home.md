@@ -10,7 +10,7 @@ we dealing with multiples framework in this process Angular, Ionic, Webpack and 
 
 # The solution :
 
-**Low level configuration** : 
+**Low level configuration** : <br>
 in you package.json make sure that "@ionic/app-scripts", "typescript" in the "dependencies" enrty <br>
 
     dependencies : {
