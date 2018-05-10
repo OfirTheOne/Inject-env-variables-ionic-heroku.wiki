@@ -11,13 +11,17 @@ we dealing with multiples framework in this process Angular, Ionic, Webpack and 
 # The solution :
 
 **Low level configuration** : <br>
-in you package.json make sure that "@ionic/app-scripts", "typescript" in the "dependencies" enrty <br>
+in your package.json make sure that "@ionic/app-scripts", "typescript" in the "dependencies" enrty <br>
 
     dependencies : {
     ... 
         "@ionic/app-scripts": "3.1.9", 
         "typescript": "~2.6.2" 
     } 
+
+to the "scripts" entry add the following : <br>
+    "postinstall": "ionic-app-scripts build --prod webpack --display-error-details --config ./config/webpack.config.js"
+
 
 ## What you need to do 
 
