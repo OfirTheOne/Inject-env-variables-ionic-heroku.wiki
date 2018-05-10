@@ -28,6 +28,7 @@ to the "scripts" entry add the following : <br>
     }
 
 with `--prod` we set the prod flag up during the build on the server, and `webpack` configure the way that webpack will bundle our app. <br>
+more on this set up [ionic-app-script doc](https://github.com/ionic-team/ionic-app-scripts#command-line-flags)
 
 <hr>
 **handle the webpack configuretion** : <br>
