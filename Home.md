@@ -10,18 +10,28 @@ we dealing with multiples framework in this process Angular, Ionic, Webpack and 
 
 # The solution :
 
-**Low level configuration** : <br>
+**handle the low level configuretion** : <br>
 in your package.json make sure that "@ionic/app-scripts", "typescript" in the "dependencies" enrty <br>
 
     dependencies : {
-    ... 
+        ... 
         "@ionic/app-scripts": "3.1.9", 
         "typescript": "~2.6.2" 
     } 
 
 to the "scripts" entry add the following : <br>
-    "postinstall": "ionic-app-scripts build --prod webpack --display-error-details --config ./config/webpack.config.js"
 
+    scripts : {
+        ...
+        "postinstall": "ionic-app-scripts build --prod webpack --display-error-details --config ./config/webpack.config.js",
+        "ionic:build": "ionic-app-scripts build --prod"
+    }
+
+with `--prod` we set the prod flag up during the build on the server, and `webpack` configure the way that webpack will bundle our app. <br>
+
+<hr>
+**handle the webpack configuretion**
+on the root of your app (same level as node_modules) creat a folder name config, and in it creat a file name `webpack.config.js` .
 
 ## What you need to do 
 
