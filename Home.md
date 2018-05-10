@@ -32,9 +32,9 @@ more on this setup [here](https://github.com/ionic-team/ionic-app-scripts#comman
 
 
 **Handle the webpack configuretion** : <br>
-on the root of your app (same level as node_modules) creat a folder name config, and in it creat a file name `webpack.config.js` .
+on the root of your app (same level as node_modules) create a folder name `config`, and in it create a file name `webpack.config.js` .
 
-the code on this file will use [Ionic Environment Variables](https://github.com/ionic-team/ionic-app-scripts#ionic-environment-variables), and mainlly [webpack](https://webpack.js.org) code.
+the code on this file will be using [Ionic Environment Variables](https://github.com/ionic-team/ionic-app-scripts#ionic-environment-variables), and mainlly [webpack](https://webpack.js.org) code.
 
 
 
