@@ -10,7 +10,7 @@ we dealing with multiples framework in this process Angular, Ionic, Webpack and 
 
 # The solution :
 
-**handle the low level configuretion** : <br>
+**Handle the low level configuretion** : <br>
 in your package.json make sure that "@ionic/app-scripts", "typescript" in the "dependencies" enrty <br>
 
     dependencies : {
@@ -30,7 +30,8 @@ to the "scripts" entry add the following : <br>
 with `--prod` we set the prod flag up during the build on the server, and `webpack` configure the way that webpack will bundle our app. <br>
 more on this setup [here](https://github.com/ionic-team/ionic-app-scripts#command-line-flags).<br>
 
-**handle the webpack configuretion** : <br>
+
+**Handle the webpack configuretion** : <br>
 on the root of your app (same level as node_modules) creat a folder name config, and in it creat a file name `webpack.config.js` .
 
 the code on this file will use [Ionic Environment Variables](https://github.com/ionic-team/ionic-app-scripts#ionic-environment-variables), and mainlly [webpack](https://webpack.js.org) code.
